@@ -1351,20 +1351,30 @@ section {
     }
 }
 
+
 /* EMAIL LINK: DESKTOP AND MOBILE */
 
-.email-mobile {
+.booking-content .email-mobile {
     display: none;
 }
 
 @media (max-width: 850px) {
 
-    .email-desktop {
+    .booking-content .email-desktop {
         display: none;
     }
 
-    .email-mobile {
+    .booking-content .email-mobile {
+        display: inline-flex;
+    }
+
+    .footer-contact .email-desktop {
+        display: none;
+    }
+
+    .footer-contact .email-mobile {
         display: inline-flex;
     }
 
 }
+
