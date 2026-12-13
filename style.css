@@ -30,6 +30,14 @@
     --color-border: rgba(143, 146, 127, 0.2);
 
     --color-glass: rgba(11, 21, 17, 0.75);
+
+    /* Compatibility variables */
+    --bg: var(--color-background);
+    --surface: var(--color-surface);
+    --surface-light: var(--color-surface-light);
+    --primary: var(--color-primary);
+    --text: var(--color-text);
+    --muted: var(--color-text-muted);
 }
 
 
@@ -1198,14 +1206,7 @@ section {
 .booking-content .btn-primary {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
     gap: 12px;
-    padding: 14px 24px;
-    background: var(--color-primary);
-    color: var(--bg);
-    border: 1px solid var(--primary);
-    border-radius: 50px;
-    text-decoration: none;
 }
 
 /* RESPONSIVE LAYOUT */
@@ -1273,7 +1274,7 @@ section {
 }
 
 .footer-links a,
-.footer-contact a {
+.footer-contact a:not(.btn-primary) {
     color: var(--muted);
     font-size: 0.85rem;
     text-decoration: none;
@@ -1281,7 +1282,7 @@ section {
 }
 
 .footer-links a:hover,
-.footer-contact a:hover {
+.footer-contact a:not(.btn-primary):hover {
     color: var(--primary);
 }
 
@@ -1292,7 +1293,7 @@ section {
     line-height: 1.8;
 }
 
-.footer-contact a {
+.footer-contact a:not(.btn-primary) {
     overflow-wrap: anywhere;
 }
 
@@ -1348,4 +1349,22 @@ section {
         flex-direction: column;
         gap: 12px;
     }
+}
+
+/* EMAIL LINK: DESKTOP AND MOBILE */
+
+.email-mobile {
+    display: none;
+}
+
+@media (max-width: 850px) {
+
+    .email-desktop {
+        display: none;
+    }
+
+    .email-mobile {
+        display: inline-flex;
+    }
+
 }
