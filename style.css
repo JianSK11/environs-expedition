@@ -1198,7 +1198,14 @@ section {
 .booking-content .btn-primary {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 12px;
+    padding: 14px 24px;
+    background: var(--color-primary);
+    color: var(--bg);
+    border: 1px solid var(--primary);
+    border-radius: 50px;
+    text-decoration: none;
 }
 
 /* RESPONSIVE LAYOUT */
