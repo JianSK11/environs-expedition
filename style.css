@@ -1351,10 +1351,13 @@ section {
     }
 }
 
-
 /* EMAIL LINK: DESKTOP AND MOBILE */
 
 .booking-content .email-mobile {
+    display: none;
+}
+
+.footer-contact .email-mobile {
     display: none;
 }
 
@@ -1377,4 +1380,3 @@ section {
     }
 
 }
-
