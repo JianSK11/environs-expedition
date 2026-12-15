@@ -531,19 +531,26 @@ section {
 .hero-story {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 12px;
 
-    color: #ffffff;
+    padding: 12px 22px;
+    border: 1px solid rgba(195, 224, 103, 0.45);
+    border-radius: 50px;
 
+    color: #ffffff;
     font-size: 13px;
     font-weight: 600;
 
-    transition: 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .hero-story:hover {
     color: var(--color-primary);
+    border-color: var(--color-primary);
+    background: rgba(195, 224, 103, 0.07);
 }
+
 
 
 /* PLAY ICON */
@@ -1379,4 +1386,299 @@ section {
         display: inline-flex;
     }
 
+}
+
+
+/* =========================================
+   TOURS PAGE — INTRODUCTION
+   ========================================= */
+
+.tours-main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 5% 80px;
+}
+
+.tours-intro {
+    max-width: 760px;
+    margin: 20px auto 55px;
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin-bottom: 18px;
+}
+
+.tours-intro h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    color: var(--color-text);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.tours-intro h1 span {
+    color: var(--color-primary);
+    font-style: italic;
+}
+
+.tours-intro p {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   TOURS PAGE — CATEGORY CARDS
+   ========================================= */
+
+.tour-categories {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.category-card {
+    position: relative;
+    display: flex;
+    min-height: 275px;
+    padding: 28px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--color-text);
+    background: var(--color-surface);
+    border: 1px solid rgba(244, 240, 229, 0.10);
+    border-radius: 24px;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                background 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary);
+    background: var(--color-surface-light);
+}
+
+.category-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.category-count {
+    color: var(--color-accent, #D6A23A);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 24px;
+}
+
+.category-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    margin-bottom: 12px;
+}
+
+.category-card h2 span {
+    color: var(--color-primary);
+    font-style: italic;
+}
+
+.category-card p {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.category-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.category-link span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--color-surface-light);
+    transition: background 0.3s ease;
+}
+
+.category-card:hover .category-link span {
+    background: var(--color-primary);
+    color: var(--color-background);
+}
+
+/* =========================================
+   TOURS PAGE — RESPONSIVE CATEGORY GRID
+   ========================================= */
+
+@media (max-width: 1000px) {
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .category-card {
+        min-height: 250px;
+        padding: 24px;
+    }
+
+    .category-card h2 {
+        font-size: 1.5rem;
+    }
+
+}
+
+/* =========================================
+   CATEGORY PAGE — INTRODUCTION
+   ========================================= */
+
+.category-main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 5% 80px;
+}
+
+.category-intro {
+    max-width: 760px;
+    margin: 20px auto 55px;
+    text-align: center;
+}
+
+.category-intro h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    color: var(--color-text);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.category-intro h1 span {
+    color: var(--color-primary);
+    font-style: italic;
+}
+
+.category-intro p {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   ABOUT US PAGE
+   ========================================= */
+
+.about-story-section {
+    padding: 65px 0;
+}
+
+.about-story-section .container {
+    max-width: 900px;
+}
+
+.about-story-section h2,
+.about-video-section h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--color-text);
+    line-height: 1.2;
+    margin: 15px 0 22px;
+}
+
+.about-story-section h2 span,
+.about-video-section h2 span {
+    color: var(--color-primary);
+    font-style: italic;
+}
+
+.about-story-section p,
+.about-video-section > .container > p {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.9;
+    max-width: 780px;
+    margin-bottom: 18px;
+}
+
+/* VIDEO SECTION */
+
+.about-video-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about-video-section .container {
+    max-width: 1000px;
+}
+
+.about-video-placeholder {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    margin: 40px auto 0;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #18221d, #0b1511);
+    border: 1px solid #344238;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.about-video-placeholder .play-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-primary);
+    color: #0b1511;
+    font-size: 1.4rem;
+    padding-left: 4px;
+}
+
+.about-video-placeholder p {
+    color: var(--color-text);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.about-video-placeholder > span:last-child {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
 }
